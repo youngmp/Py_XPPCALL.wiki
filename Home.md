@@ -1,0 +1,1 @@
+Please click [here](https://github.com/iprokin/Py_XPPCALL/wiki) for the official Py_XPPCALL wiki
